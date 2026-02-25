@@ -1,0 +1,20 @@
+# Machine Learning Models
+models/*.pt
+models/*.onnx
+
+# Application Output
+output/
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
